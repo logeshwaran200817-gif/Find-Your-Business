@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | Find Your Business</title>
+    <link rel="stylesheet" href="../style.css/FURB.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+    <nav class="navbar">
+        <h2>Find Your Business</h2>
+        <div class="nav-right">
+            <a class="nav-link" href="FURB.html">Back to exploring</a>
+            <details class="display-settings">
+                <summary aria-label="Display settings" title="Display settings"><span aria-hidden="true">Aa</span></summary>
+                <div class="display-menu">
+                    <p class="display-menu-title">Display settings</p>
+                    <label for="theme-setting">Theme</label>
+                    <select id="theme-setting">
+                        <option value="light">Daylight</option>
+                        <option value="dark">Night</option>
+                        <option value="contrast">High contrast</option>
+                    </select>
+                    <label for="font-setting">Font</label>
+                    <select id="font-setting">
+                        <option value="modern">Modern</option>
+                        <option value="editorial">Editorial</option>
+                        <option value="system">System</option>
+                    </select>
+                </div>
+            </details>
+        </div>
+    </nav>
+
+    <main class="auth-shell">
+        <section class="auth-panel" aria-labelledby="auth-title">
+            <h1 id="auth-title">Welcome back</h1>
+            <p class="auth-intro" id="auth-intro">Sign in to continue exploring business opportunities.</p>
+
+            <form class="auth-form" id="auth-form">
+                <div id="name-field" hidden>
+                    <label for="name">Your name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" minlength="2">
+                </div>
+
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" autocomplete="current-password" minlength="8" required>
+
+                <button class="auth-submit" id="submit-button" type="submit">Sign in</button>
+                <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="auth-switch" id="auth-switch">
+                New here?
+                <button type="button" id="switch-mode">Create an account</button>
+            </p>
+        </section>
+        <a class="back-link" href="FURB.html">&#8592; Return to the business explorer</a>
+    </main>
+
+    <script src="../script.js/display-settings.js"></script>
+    <script src="../script.js/auth.js"></script>
+</body>
+</html>

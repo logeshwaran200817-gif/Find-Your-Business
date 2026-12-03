@@ -1,0 +1,6 @@
+.env
+.venv/
+.vscode/
+backend/users.db
+__pycache__/
+*.py[cod]

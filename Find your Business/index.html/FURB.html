@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Business</title>
+    <link rel="stylesheet" href="../style.css/FURB.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a class="brand" href="FURB.html" aria-label="Find Your Business home">
+            <span class="brand-mark" aria-hidden="true">F</span>
+            <span>Find Your Business</span>
+        </a>
+        <div class="nav-right">
+            <span class="nav-caption">LOCAL BUSINESS PLANNER</span>
+            <a class="nav-link" href="retail-adviser.html">Retail AI <span aria-hidden="true">&#8599;</span></a>
+            <a class="nav-link" href="login.html">Sign in <span aria-hidden="true">&#8599;</span></a>
+            <details class="display-settings">
+                <summary aria-label="Display settings" title="Display settings"><span aria-hidden="true">Aa</span></summary>
+                <div class="display-menu">
+                    <p class="display-menu-title">Display settings</p>
+                    <label for="theme-setting">Theme</label>
+                    <select id="theme-setting">
+                        <option value="light">Daylight</option>
+                        <option value="dark">Night</option>
+                        <option value="contrast">High contrast</option>
+                    </select>
+                    <label for="font-setting">Font</label>
+                    <select id="font-setting">
+                        <option value="modern">Modern</option>
+                        <option value="editorial">Editorial</option>
+                        <option value="system">System</option>
+                    </select>
+                </div>
+            </details>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <p class="eyebrow"><span></span> PLAN WITH LOCAL INSIGHT</p>
+            <h1>Find the right place<br>to start something.</h1>
+            <p class="hero-copy">Explore nearby shops and business ideas that fit the investment you have in mind.</p>
+        </div>
+    </section>
+
+    <main class="workspace">
+        <section class="map-section" aria-labelledby="map-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow section-eyebrow">YOUR AREA</p>
+                    <h2 id="map-title">Nearby business map</h2>
+                    <p class="section-copy">See your location and shops around you.</p>
+                </div>
+                <div class="map-actions">
+                    <button class="button-secondary" type="button" onclick="showMap()">
+                        <span class="button-icon" aria-hidden="true">&#9678;</span> Find my location
+                    </button>
+                    <button class="button-primary" type="button" onclick="loadNearbyShops()">
+                        Find nearby shops <span aria-hidden="true">&#8594;</span>
+                    </button>
+                </div>
+            </div>
+
+            <p id="location-status" class="location-status" role="status" aria-live="polite"></p>
+            <div id="map" aria-label="Map showing your location and nearby shops"></div>
+            <p class="map-note">Map data &copy; OpenStreetMap contributors</p>
+        </section>
+
+        <section class="opportunity-section" aria-labelledby="opportunity-title">
+            <div class="section-heading opportunity-heading">
+                <div>
+                    <p class="eyebrow section-eyebrow">MAKE A PLAN</p>
+                    <h2 id="opportunity-title">Explore business ideas</h2>
+                    <p class="section-copy">Match opportunities to your budget and interests.</p>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <div class="search-fields">
+                    <div class="field-group">
+                        <label for="budget">Available investment</label>
+                        <div class="budget-input">
+                            <span aria-hidden="true">&#8377;</span>
+                            <input type="number" id="budget" min="1" placeholder="e.g. 250000">
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="category">Business category</label>
+                        <select id="category">
+                            <option value="All">All categories</option>
+                            <option value="Food">Food</option>
+                            <option value="Retail">Retail</option>
+                            <option value="Services">Services</option>
+                            <option value="Agriculture">Agriculture</option>
+                            <option value="Digital Services">Digital Services</option>
+                        </select>
+                    </div>
+                    <button class="button-primary find-button" type="button" onclick="findBusinesses()">
+                        Find opportunities <span aria-hidden="true">&#8594;</span>
+                    </button>
+                </div>
+
+                <div id="results" class="results" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>Find Your Business</span>
+        <span>Explore carefully. Start confidently.</span>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../script.js/display-settings.js"></script>
+    <script src="../script.js/FURB.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retail AI Adviser | Find Your Business</title>
+    <link rel="stylesheet" href="../style.css/FURB.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="retail-chat-page">
+    <nav class="navbar">
+        <a class="brand" href="FURB.html" aria-label="Find Your Business home">
+            <span class="brand-mark" aria-hidden="true">F</span>
+            <span>Find Your Business</span>
+        </a>
+        <div class="nav-right">
+            <a class="nav-link" href="FURB.html">Business planner <span aria-hidden="true">&#8599;</span></a>
+            <a class="nav-link" href="login.html">Sign in <span aria-hidden="true">&#8599;</span></a>
+            <details class="display-settings">
+                <summary aria-label="Display settings" title="Display settings"><span aria-hidden="true">Aa</span></summary>
+                <div class="display-menu">
+                    <p class="display-menu-title">Display settings</p>
+                    <label for="theme-setting">Theme</label>
+                    <select id="theme-setting">
+                        <option value="light">Daylight</option>
+                        <option value="dark">Night</option>
+                        <option value="contrast">High contrast</option>
+                    </select>
+                    <label for="font-setting">Font</label>
+                    <select id="font-setting">
+                        <option value="modern">Modern</option>
+                        <option value="editorial">Editorial</option>
+                        <option value="system">System</option>
+                    </select>
+                </div>
+            </details>
+        </div>
+    </nav>
+
+    <main class="chat-workspace">
+        <header class="chat-header">
+            <div class="chat-monogram" aria-hidden="true"><span>R</span><i></i></div>
+            <div>
+                <p class="eyebrow section-eyebrow">YOUR SHOP, BETTER PLANNED</p>
+                <h1 id="adviser-title">Retail AI Adviser</h1>
+                <p class="section-copy">Practical ideas for stock, pricing, customer experience, and shop growth.</p>
+            </div>
+            <div class="adviser-status"><span></span> READY TO HELP</div>
+            <button class="clear-chat" id="clear-chat" type="button" title="Clear conversation" aria-label="Clear conversation">
+                <span aria-hidden="true">&#8635;</span> New chat
+            </button>
+        </header>
+
+        <section class="business-context" aria-label="Choose a business for tailored advice">
+            <div class="context-copy">
+                <span class="context-kicker">PERSONALIZE YOUR ADVICE</span>
+                <span class="context-description" id="business-description">Choose a business idea to focus this conversation.</span>
+            </div>
+            <label class="visually-hidden" for="business-select">Select your business idea</label>
+            <select id="business-select" aria-label="Select your business idea">
+                <option value="">General retail advice</option>
+            </select>
+        </section>
+
+        <section class="language-context" aria-label="Choose adviser reply language">
+            <div class="context-copy">
+                <span class="context-kicker">REPLY LANGUAGE</span>
+                <span class="context-description">Choose how the adviser should reply.</span>
+            </div>
+            <div class="language-controls">
+                <label class="visually-hidden" for="reply-language">Reply language</label>
+                <select id="reply-language">
+                    <option value="English">English</option>
+                    <option value="Hindi">Hindi (हिन्दी)</option>
+                    <option value="Bengali">Bengali (বাংলা)</option>
+                    <option value="Telugu">Telugu (తెలుగు)</option>
+                    <option value="Marathi">Marathi (मराठी)</option>
+                    <option value="Tamil">Tamil (தமிழ்)</option>
+                    <option value="Urdu">Urdu (اردو)</option>
+                    <option value="Gujarati">Gujarati (ગુજરાતી)</option>
+                    <option value="Kannada">Kannada (ಕನ್ನಡ)</option>
+                    <option value="Odia">Odia (ଓଡ଼ିଆ)</option>
+                    <option value="Malayalam">Malayalam (മലയാളം)</option>
+                    <option value="Punjabi">Punjabi (ਪੰਜਾਬੀ)</option>
+                    <option value="Assamese">Assamese (অসমীয়া)</option>
+                    <option value="Maithili">Maithili (मैथिली)</option>
+                    <option value="Santali">Santali (ᱥᱟᱱᱛᱟᱲᱤ)</option>
+                    <option value="Kashmiri">Kashmiri (कॉशुर)</option>
+                    <option value="Nepali">Nepali (नेपाली)</option>
+                    <option value="Konkani">Konkani (कोंकणी)</option>
+                    <option value="Manipuri">Manipuri / Meitei (মৈতৈলোন্)</option>
+                    <option value="Bodo">Bodo (बर’)</option>
+                    <option value="Dogri">Dogri (डोगरी)</option>
+                    <option value="Custom">Other language…</option>
+                </select>
+                <input id="custom-language" type="text" maxlength="60" placeholder="Type a language" aria-label="Other reply language" hidden>
+            </div>
+        </section>
+
+        <section class="finance-section" aria-labelledby="finance-title">
+            <div class="finance-heading">
+                <div>
+                    <p class="eyebrow section-eyebrow">MONTHLY MONEY CHECK</p>
+                    <h2 id="finance-title">Profit &amp; loss planner</h2>
+                    <p class="section-copy">Enter this month’s sales and costs. Worker pay is estimated from attendance.</p>
+                </div>
+                <span class="finance-period">MONTHLY ESTIMATE</span>
+            </div>
+
+            <div class="finance-layout">
+                <div class="finance-inputs">
+                    <div class="finance-field-grid">
+                        <div class="finance-field">
+                            <label for="finance-sales">Total sales</label>
+                            <div class="money-field"><span aria-hidden="true">&#8377;</span><input id="finance-sales" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+                        </div>
+                        <div class="finance-field">
+                            <label for="finance-stock">Stock / product costs</label>
+                            <div class="money-field"><span aria-hidden="true">&#8377;</span><input id="finance-stock" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+                        </div>
+                        <div class="finance-field">
+                            <label for="finance-expenses">Other expenses</label>
+                            <div class="money-field"><span aria-hidden="true">&#8377;</span><input id="finance-expenses" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+                        </div>
+                        <div class="finance-field">
+                            <label for="working-days">Working days this month</label>
+                            <input id="working-days" type="number" min="1" max="31" step="1" value="26" inputmode="numeric">
+                        </div>
+                    </div>
+
+                    <div class="worker-section">
+                        <div class="worker-heading">
+                            <div>
+                                <h3>Workers &amp; attendance</h3>
+                                <p>Pay estimate = monthly salary &times; days attended &divide; working days.</p>
+                            </div>
+                            <button class="button-secondary add-worker" id="add-worker" type="button"><span aria-hidden="true">+</span> Add worker</button>
+                        </div>
+                        <div class="worker-list" id="worker-list" aria-live="polite"></div>
+                    </div>
+
+                    <div class="loan-section">
+                        <div class="worker-heading">
+                            <div>
+                                <h3>Business loan estimate</h3>
+                                <p>Fixed monthly repayments using a standard reducing-balance estimate.</p>
+                            </div>
+                            <label class="loan-toggle" for="loan-enabled">
+                                <input id="loan-enabled" type="checkbox">
+                                Include loan
+                            </label>
+                        </div>
+                        <div class="loan-field-grid" id="loan-fields" hidden>
+                            <div class="finance-field">
+                                <label for="loan-principal">Loan amount</label>
+                                <div class="money-field"><span aria-hidden="true">&#8377;</span><input id="loan-principal" type="number" min="1" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+                            </div>
+                            <div class="finance-field">
+                                <label for="loan-rate">Annual interest rate</label>
+                                <div class="percent-field"><input id="loan-rate" type="number" min="0" max="100" step="0.01" inputmode="decimal" placeholder="0.00"><span>%</span></div>
+                            </div>
+                            <div class="finance-field">
+                                <label for="loan-term">Loan term</label>
+                                <div class="term-field"><input id="loan-term" type="number" min="1" max="600" step="1" inputmode="numeric" placeholder="e.g. 36"><span>months</span></div>
+                            </div>
+                            <div class="loan-estimate-card" aria-live="polite">
+                                <span>EST. MONTHLY INSTALLMENT</span>
+                                <strong id="loan-payment">&#8377;0</strong>
+                                <small id="loan-interest-total">Total interest: &#8377;0</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="profit-summary" aria-live="polite" aria-label="Monthly profit and loss summary">
+                    <p class="summary-label">ESTIMATED NET RESULT</p>
+                    <p class="profit-value" id="profit-value">&#8377;0</p>
+                    <p class="profit-state" id="profit-state">Add your monthly figures</p>
+                    <dl class="summary-breakdown">
+                        <div><dt>Sales</dt><dd id="summary-sales">&#8377;0</dd></div>
+                        <div><dt>Stock costs</dt><dd id="summary-stock">&#8377;0</dd></div>
+                        <div><dt>Other expenses</dt><dd id="summary-expenses">&#8377;0</dd></div>
+                        <div><dt>Worker pay estimate</dt><dd id="summary-payroll">&#8377;0</dd></div>
+                        <div><dt>Loan installment</dt><dd id="summary-loan">&#8377;0</dd></div>
+                        <div class="summary-total"><dt>Total costs</dt><dd id="summary-costs">&#8377;0</dd></div>
+                    </dl>
+                    <p class="summary-caveat">Estimate only. Loan fees, insurance, variable rates, taxes, and local employment rules may change actual cash flow and repayment.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="chat-panel" aria-label="Retail adviser conversation">
+            <div class="chat-transcript" id="chat-transcript" role="log" aria-live="polite" aria-relevant="additions">
+                <div class="assistant-message">
+                    <span class="message-label">RETAIL ADVISER</span>
+                    <p>Hi. Tell me a little about your shop and what you’re working on. I can help you think through inventory, pricing, merchandising, or attracting customers.</p>
+                </div>
+            </div>
+            <div class="prompt-suggestions" aria-label="Suggested questions">
+                <span class="suggestion-label">QUICK START</span>
+                <button type="button" data-prompt="How should I decide which products to restock?">Plan my stock</button>
+                <button type="button" data-prompt="What are practical ways to bring more customers into a small local shop?">Attract customers</button>
+                <button type="button" data-prompt="How can I price products while accounting for costs and a reasonable margin?">Review my pricing</button>
+            </div>
+            <form class="chat-composer" id="chat-form">
+                <label class="visually-hidden" for="chat-input">Message the retail adviser</label>
+                <textarea id="chat-input" name="message" rows="2" maxlength="3000" placeholder="Ask a retail business question..." required></textarea>
+                <div class="composer-footer">
+                    <span>Enter to send <span aria-hidden="true">&middot;</span> Shift + Enter for a new line</span>
+                    <button class="button-primary send-button" id="send-button" type="submit" aria-label="Send message">
+                        Send <span aria-hidden="true">&#8594;</span>
+                    </button>
+                </div>
+            </form>
+            <p class="chat-footnote" id="chat-status" role="status" aria-live="polite">Advice is general; verify local legal, tax, and financial requirements.</p>
+        </section>
+    </main>
+
+    <script src="../script.js/display-settings.js"></script>
+    <script src="../script.js/retail-chat.js"></script>
+</body>
+</html>
